@@ -1,4 +1,4 @@
-# AN07 写作 B：图表短文｜例题答案
+# AN07 写作 B：图表、文字与图画提示短文｜例题答案
 
 [返回题目](EX07-短文写作B-例题.md) · [章节笔记](07-短文写作B.md) · [204 目录](index.md)
 
@@ -107,5 +107,59 @@ In my view, adults should make these opportunities easy to use. Schools could or
 
 1. 54.6% 与 54.5% 只差 0.1 个百分点，要写接近，不能说前者遥遥领先。
 2. 图表记录观点，不是对每名儿童的因果测量；评论用探索、运动或家庭互动的具体机制。
+
+### 第 7 题｜短文写作：纸质书与电子书的选择
+
+**来源：**（本资料自拟；用于扩展任务类型，不对应某年真题）。
+
+> 解：
+>
+> 1. 争点是是否全部转向电子书，不是两者是否各有用途；必须明确立场。
+> 2. 比较可获得性、使用需要等维度，理由要支撑观点，不能虚构调查比例。
+> 3. 提出具体资源分配办法，完成建议任务，不套用图表开头。
+>
+> **参考范文（自拟）：**
+>
+> Libraries should expand access to e-books, but stopping all purchases of printed books would be too simple a solution. Different readers need different ways to use information.
+>
+> Electronic books are convenient for students who cannot visit the library regularly. Search tools may also help readers locate relevant passages quickly. However, access can depend on devices, licenses and a reliable connection. Some students prefer printed copies for long reading sessions, and not every useful title is available digitally. These differences suggest that the two formats can complement each other.
+>
+> Instead of choosing one format for everyone, a library could review borrowing records and ask students which materials they need. It could buy electronic editions where remote access matters most while keeping printed copies of heavily used titles. A small trial would allow staff to compare demand and adjust spending. The aim should be useful access, not the disappearance of a particular format.
+
+### 第 8 题｜短文写作：只收藏不实践
+
+**来源：**（本资料自拟；用于扩展任务类型，不对应某年真题）。
+
+> 解：
+>
+> 1. 先写可见动作和空白练习本，不杜撰年龄或统计数字。
+> 2. 说明资源积累与实际练习之间的反差，不能把收藏本身说成毫无价值。
+> 3. 建议用小任务、限时和复盘将资源转为行动，回应图画主题。
+>
+> **参考范文（自拟）：**
+>
+> In the picture, a person keeps saving educational videos while an exercise book remains blank on the desk. A clock shows that it is already late. The contrast suggests that collecting learning resources can create a sense of progress without much actual practice.
+>
+> Saving a useful lesson is not a bad habit in itself. The difficulty begins when searching and collecting replace the work needed to understand a topic. A learner may watch several explanations and still be unable to solve a simple problem independently. Real understanding usually requires trying, making mistakes and reviewing what went wrong.
+>
+> One practical approach is to choose a single resource and set a small task before opening another video. After studying an explanation, learners could close it and complete an exercise from memory. Keeping a brief record of difficulties would then guide the next session. In this way, online materials become tools for action rather than an endless collection.
+
+### 第 9 题｜短文写作：学会核对信息
+
+**来源：**（本资料自拟；用于扩展任务类型，不对应某年真题）。
+
+> 解：
+>
+> 1. 叙述须有背景、具体错误、纠正行动及结果，不只罗列核验信息的好处。
+> 2. 用过去时展开经历，结尾可用现在时总结一般启示。
+> 3. 不将自拟经历说成真实调查或某年考试材料，不虚构权威引文。
+>
+> **参考范文（自拟）：**
+>
+> While preparing a class presentation, I once copied a date from a short online summary without checking its source. During a practice session, a teammate noticed that the date did not agree with the document mentioned on the same slide. Our explanation no longer made sense.
+>
+> We returned to the original document and discovered that I had confused its publication date with the date of the event. After correcting the slide, we checked the other key facts and added clear source notes. The final presentation was more accurate, and we could explain where our information came from.
+>
+> The experience taught me that a confident sentence is not necessarily a reliable one. Before using an important fact, I now check the original source and distinguish what it says from my own interpretation. This takes extra time, but it prevents small errors from shaping an entire argument.
 
 [返回 EX07 例题](EX07-短文写作B-例题.md)
