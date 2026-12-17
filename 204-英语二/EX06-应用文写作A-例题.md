@@ -1,59 +1,39 @@
-# EX06 写作 A：应用文｜例题
+# EX06 应用文写作 A｜独立练习
 
-[章节笔记](06-应用文写作A.md) · [204 目录](index.md) · [答案与解析](AN06-应用文写作A-例题答案.md)
+[本科目录](index.md) · [正文](06-应用文写作A.md) · [答案与解析](AN06-应用文写作A-例题答案.md) · [来源规则](../refs.md)
 
-本章 6 题。真题参考范围为 **2022—2026 招生年度**；标为改编或题意转述的内容不等同于原卷，其他为自拟。每题单独写约 100 词。先圈写给谁、任务有几项，然后写正文并按要求署名。
+原卷出处见 [离线题源](../refs.md#四204-获准题目)，题号、分值与作答要求按当年试题保留。
 
-每题标明来源；公开来源供核对，建议做完再打开。
+> 本批选题窗口：2026、2025、2024、2023、2022。共 2 道原题，题号为本章练习编号。
 
-## 分题练习
+## 练习 1｜2023 年第 47 题
 
-### 第 1 题｜应用文：介绍短剧并发出邀请
+**来源**：2023 年 204 第 47 题，写作 A 节，`C:\books\英语2\2023年考研英语二.pdf`，PDF 第 13 页。
 
-**来源：**（2025 年 204 第 47 题题意转述；范文自拟，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+**47. Directions:**
 
-你正计划根据一部中国古典小说改编一出短剧。给朋友 John 写一封约 100 词的邮件：①介绍短剧；②邀请他参与。署名 Li Ming。
+An art exhibition and a robot show are to be held on Sunday, and your friend David asks you which one he should go to. Write him an email to
 
-### 第 2 题｜应用文：提出古镇调查计划并征求意见
+1\) make a suggestion, and
 
-**来源：**（2024 年 204 第 47 题题意转述；范文自拟，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
+2\) give your reason(s).
 
-你和 Jack 要调查一座古镇的老房屋保护情况。写约 100 词邮件：①提出调查计划；②征求他的意见。署名 Li Ming。
+Write your answer in about 100 words on the ANSWER SHEET.
 
-### 第 3 题｜应用文：校园美食节通知
+Do not use your own name in your email, use “Li Ming” instead. (10 points)
 
-**来源：**（2022 年 204 第 47 题校园美食节主题改编；具体任务与范文自拟，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+## 练习 2｜2022 年第 47 题
 
-你代表学生会起草约 100 词的英文通知，介绍校园美食节、说明时间地点，并招募负责引导访客的志愿者，给出报名办法。署名 Student Union。
+**来源**：2022 年 204 第 47 题，写作 A 节，`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 13 页。
 
-### 第 4 题｜应用文：道歉并改约访谈
+**47. Directions:**
 
-**来源：**（本资料自拟）。
+Suppose you are planning a campus food festival. Write an email to the international students in your university to
 
-你未能参加和同学 Sam 约好的访谈。用约 100 词写邮件：①道歉并简述原因；②提出两个补约时间并说明如何确认；③发出可先进行的准备建议。署名 Li Ming。
+1\) introduce the food festival, and
 
-### 第 5 题｜应用文：向图书馆提出建议
+2\) invite them to participate.
 
-**来源：**（本资料自拟）。
+You should write about 100 words on the ANSWER SHEET.
 
-校图书馆考试周座位紧张。给图书馆负责人写约 100 词邮件：①描述一个具体问题；②提出两条可执行建议；③请求试行或反馈。署名 Li Ming。
-
-### 第 6 题｜应用文：回应朋友一家在中国的旅行视频
-
-**来源：**（2026 年 204 第 47 题题意转述；范文自拟，[新东方公开估分卷·翻译及应用文](https://kaoyan.xdf.cn/202512/15055199_10.html)）。
-
-你的朋友 Jack 发来一家人在中国旅行的视频。写约 100 词邮件：①写出你看完视频的感受；②表达希望进一步了解这次旅行的愿望。署名 Li Ming。
-
-### 第 7 题｜应用文：记录读书会分工
-
-**来源：**（本资料自拟；用于扩展任务类型，不对应某年真题）。
-
-读书会于 9 月 2 日在 105 室开会，决定 9 月 16 日举办分享活动。Alex 预约场地，Mei 收集书目，成员须于 9 月 8 日前提交书名。写约 100 词英文纪要，不写成邀请函。
-
-### 第 8 题｜应用文：自习室临时关闭告示
-
-**来源：**（本资料自拟；用于扩展任务类型，不对应某年真题）。
-
-学生中心自习室将在 10 月 10 日上午清洁维护，下午 1 点重新开放；读者上午可使用隔壁教学楼 202 室。写约 100 词英文告示，说明安排并致歉。
-
-[做完后核对 AN06 答案与解析](AN06-应用文写作A-例题答案.md)
+Do not use your own name. Use “Li Ming” instead. (10 points)

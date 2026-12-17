@@ -1,259 +1,145 @@
-# EX04 阅读理解 B｜例题
+# EX04 阅读理解 B｜独立练习
 
-[章节笔记](04-阅读理解B.md) · [204 目录](index.md) · [答案与解析](AN04-阅读理解B-例题答案.md)
+[本科目录](index.md) · [正文](04-阅读理解B.md) · [答案与解析](AN04-阅读理解B-例题答案.md) · [来源规则](../refs.md)
 
-本章 25 题。真题参考范围为 **2022—2026 招生年度**；标为改编或题意转述的内容不等同于原卷，其他为自拟。五组匹配，每组 5 小题、7 个备选项。每组选项最多使用一次；先选有直接证据的段落或人物。
+> 共 10 道原题。首批选题窗口：2022—2026 年；增补沿用同一窗口。标题中的练习编号按章连续。
 
-每题标明来源；公开来源供核对，建议做完再打开。
+**共享材料｜2022 年阅读 B**（`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页）。先通读原文，在每个编号处选一个小标题。
 
-## 第一组：小标题对应（第 1—5 题）
+**Directions:** Read the following text and answer the questions by choosing the most suitable subheading from the list A-G for each numbered paragraphs (41-45). There are two extra subheadings which you do not need to use. Mark your answers on the ANSWER SHEET. (10 points)
 
-**来源：**（2025 年 204 阅读 B 第 41—45 题题型与主题改编，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+- A. Make it a habit
+- B. Don’t go it alone
+- C. Start low, go slow
+- D. Talk with your doctor
+- E. Listen to your body
+- F. Go through the motions
+- G. Round out your routine.
 
-Read the five paragraphs and match each with the best heading. Two headings are extra. Use each heading at most once.
+How to Get Active Again
 
-A. Show how the idea can help
+Getting back into exercise can be a challenge in the best of times, but with gyms and in person exercise classes off-limits to many people these days because of COVID-19 concerns, it can be tricky to know where to start. And it’s important to get the right dose of activity. “Too much too soon either results in injury or burnout,” says Mary Yoke, PhD, a faculty member in the kinesiology department at Indiana University in Bloomington. The following simple strategies will help you return to exercise safely after a break.
 
-B. Start with a small test
+**41.** `_________________________`
 
-C. Ask for a higher budget first
+Don’t try to go back to what you were doing before your break. If you were walking 3 miles a day, playing 18 holes of golf three times a week, or lifting 10-pound dumbbells for three sets of 10 reps, reduce activity to half a mile every other day, or nine holes of golf once a week with short walks on other days, or use 5-pound dumbbells for one set of 10 reps. Increase time, distance, and intensity gradually. “This isn’t something you can do overnight,” Denay says. But you’ll reap benefits such as less anxiety and improved sleep right away.
 
-D. Recognize the contribution of earlier ideas
+**42.** `_________________________`
 
-E. Describe the problem without blaming people
+If you’re breathing too hard to talk in complete sentences, back off. If you feel good, go a little longer or faster. Feeling wiped out after a session? Go easier next time. And stay alert to serious symptoms, such as chest pain or pressure, severe shortness of breath or dizziness, or faintness, and seek medical attention immediately.
 
-F. Listen to concerns before responding
+**43.** `_________________________`
 
-G. Replace discussion with a written vote
+Consistency is the key to getting stronger and building endurance and stamina. Ten minutes of activity per day is a good start, says Marcus Jackovitz, DPT, a physical therapist at the University of Miami Hospital. All the experts we spoke with highly recommend walking because it’s the easiest, most accessible form of exercise. Although it can be a workout on its own, if your goal is to get back to Zumba classes, tennis, cycling, or any other activity, walking is also a great first step.
 
-### 第 1 题｜匹配
+**44.** `_________________________`
 
-**来源：**（2025 年 204 阅读 B 主题改编，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+Even if you can’t yet do a favorite activity, you can practice the moves. With or without a club or racket, swing like you’re hitting the ball. Paddle like you’re in a kayak or canoe. Mimic your favorite swimming strokes. The action will remind you of the joy the activity brought you and prime your muscles for when you can get out there again.
 
-The booking tool made people wait, but its designers were not careless: they were solving a different problem. Instead of accusing them of poor work, explain where the queue forms and how long people wait now. This will keep the conversation on a solvable issue.
+**45.** `_________________________`
 
-### 第 2 题｜匹配
+Exercising with others “can keep you accountable and make it more fun, so you’re more likely to do it again,” Jackovitz says. You can do activities such as golf and tennis or take a walk with others and still be socially distant. But when you can’t connect in person, consider using technology. Chat on the phone with a friend while you walk around your neighborhood. FaceTime or Zoom with a relative as you strength train or stretch at home. You can also join a livestream or on-demand exercise class.
 
-**来源：**（2025 年 204 阅读 B 主题改编，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+## 练习 1｜2022 年第 41 题
 
-When a colleague objects, begin by finding out what would go wrong from their perspective. Repeat the concern in your own words and check that you understood it before presenting your response.
+**来源**：2022 年 204 第 41 题，阅读 B，2 分。`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页。
 
-### 第 3 题｜匹配
+## 练习 2｜2022 年第 42 题
 
-**来源：**（2025 年 204 阅读 B 第 44 题主题改编，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+**来源**：2022 年 204 第 42 题，阅读 B，2 分。`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页。
 
-A previous filing method once helped the team keep accurate records. Acknowledge that achievement and explain which part the new system will build on. You need not make the earlier work seem foolish to support an improvement.
+## 练习 3｜2022 年第 43 题
 
-### 第 4 题｜匹配
+**来源**：2022 年 204 第 43 题，阅读 B，2 分。`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页。
 
-**来源：**（2025 年 204 阅读 B 第 45 题主题改编，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+## 练习 4｜2022 年第 44 题
 
-Rather than repeating everything that is broken, tell people which tasks will become easier and who will benefit. It is possible to be positive without promising more than the proposal can deliver.
+**来源**：2022 年 204 第 44 题，阅读 B，2 分。`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页。
 
-### 第 5 题｜匹配
+## 练习 5｜2022 年第 45 题
 
-**来源：**（2025 年 204 阅读 B 题型自拟段落，[中国教育在线试题及答案](https://kaoyan.eol.cn/shiti/yingyu/202412/t20241226_2648419.shtml)）。
+**来源**：2022 年 204 第 45 题，阅读 B，2 分。`C:\books\英语2\2022年考研英语二.pdf`，PDF 第 11—12 页。
 
-Give the idea to one volunteer team for two weeks. Agree in advance on a simple measure of success. Use the results to decide whether to improve the design, extend its use or drop it.
+-----
 
-## 第二组：小标题对应（第 6—10 题）
+**增补练习｜2022—2026 年**
 
-**来源：**（2022 年 204 阅读 B 第 41—45 题运动建议主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+**共享材料｜2024 年阅读 B**（`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页）。原卷左右两栏分开列出。
 
-Choose the best heading for each paragraph. Two headings are extra. Use each heading at most once.
+**Directions:** Read the following text and match each of the numbered items in the left column to its corresponding information in the right column. There are two extra choices in the right column. Mark your answers on the ANSWER SHEET. (10 points)
 
-A. Follow the appointment time strictly
+**How Colleges Weigh Applicants’ Extracurricular Activities**
 
-B. Begin at a manageable level
+High school students eager to stand out in the college application process often participate in a litany of extracurricular activities hoping to bolster their chances of admission to a selective undergraduate institution.
 
-C. Notice signs that you need to stop
+However, college admissions experts say that the quality of a college hopeful’s extracurricular activities matters more than the number of activities he or she participates in.
 
-D. Build activity into an existing routine
+Sue Rexford, the director of college guidance at the Charles E. Smith Jewish Day School, says it is not necessary for a student filling out the Common Application to list 10 activities in the application.
 
-E. Let a partner support your plan
+“No college will expect that a student has a huge laundry list of extracurriculars that they have been passionately involved in each for an extended period of time,” Rexford wrote in an email.
 
-F. Buy specialist equipment at the start
+Experts say it is tougher to distinguish oneself in a school-affiliated extracurricular activity that is common among high school students than it is to stand out while doing an uncommon activity.
 
-G. Keep moving even on an ordinary day
+“The competition to stand out and make an impact is going to be much stiffer, and so if they’re going to do a popular activity, I’d say, be the best at it,” says Sara Harberson, a college admissions consultant.
 
-### 第 6 题｜匹配
+High school students who have an impressive personal project they are working on independently often impress colleges, experts say.
 
-**来源：**（2022 年 204 阅读 B 第 41 题主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+“For example, a student with an interest in entrepreneurship could demonstrate skill and potential by starting a profitable small business,” Olivia Valdes, the founder of Zen Admissions consulting firm, wrote in an email.
 
-A beginner does not need an hour at the gym. A ten-minute walk at a comfortable pace lets you learn how exercise fits into your day. Increase the duration only when the shorter walk feels manageable.
+Joseph Adegboyega-Edun, a Maryland high school guidance counselor, says unconventional extracurricular activities can help students impress college admissions offices, assuming they demonstrated serious commitment.
 
-### 第 7 题｜匹配
+“Again, since one of the big questions high school seniors must consider is ‘What makes you unique?,’ having an uncommon extracurricular activity vs. a conventional one is an advantage,” he wrote in an email.
 
-**来源：**（2022 年 204 阅读 B 第 42 题主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+Experts say demonstrating talent in at least one extracurricular activity can help in the college admissions process, especially at top-tier undergraduate institutions.
 
-Soreness the day after a new activity is one thing; sudden pain or dizziness during exercise is another. Rather than proving your dedication by continuing, recognize those signals and take a break or seek appropriate advice.
+“Distinguishing yourself in one focused type of extracurricular activity can be a positive in the admissions process, especially for highly selective institutions, where having top grades and test scores is not enough,” Katie Kelley, admissions counselor at IvyWise admissions consultancy, wrote in an email.
 
-### 第 8 题｜匹配
+“Students need to have that quality or hook that will appeal to admissions officers and allow them to visualize how the student might come and enrich their campus community.”
 
-**来源：**（2022 年 204 阅读 B 第 43 题主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+Extracurricular activities related to the college major declared on a college application are beneficial, experts suggest.
 
-Attach a short walk to something you already do reliably. For example, go out just after lunch on workdays. This makes the new action less dependent on remembering a separate instruction.
+“If you already know your major, having an extracurricular that fits into that major can be a big plus,” says Mayghin Levine, the manager of educational opportunities with The Cabbage Patch Settlement House, a Louisville, Kentucky, nonprofit community center.
 
-### 第 9 题｜匹配
+High school students who have had a strong positive influence on their community through an extracurricular activity may impress a college and win a scholarship, says Erica Gwyn, a former math and science magnet program assistant at a public high school who is now executive director of the Kaleidoscope Careers Academy in Atlanta, a nonprofit organization.
 
-**来源：**（2022 年 204 阅读 B 第 44 题主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+**右栏**
 
-You do not have to wait for an exceptional burst of energy. On a routine day you can still take an easy walk or do a short stretch. A modest activity is easier to repeat than a heroic one.
+- A. Students who stand out in a specific extracurricular activity will be favored by top-tier institutions.
+- B. Students whose extracurricular activity has benefited their community are likely to win a scholarship.
+- C. Undertaking too many extracurricular activities will hardly be seen as a plus by colleges.
+- D. A student who exhibits abilities in doing business can impress colleges.
+- E. High school students participating in a popular activity should excel in it.
+- F. Engaging in uncommon activities can demonstrate students’ determination and dedication.
+- G. It is advisable for students to choose an extracurricular activity that is related to their future study at college.
 
-### 第 10 题｜匹配
+**左栏**
 
-**来源：**（2022 年 204 阅读 B 第 45 题主题改编，[中国教育在线试题与解析](https://kaoyan.eol.cn/shiti/yingyu/202203/t20220331_2218132.shtml)）。
+## 练习 6｜2024 年第 41 题
 
-If you tend to cancel a walk at the last minute, arrange to meet a friend. Your partner need not move at the same speed as you; agreeing where to meet may be enough to keep both of you on track.
+**来源**：2024 年 204 第 41 题，阅读 B，2 分。`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页。
 
-## 第三组：人物观点对应（第 11—15 题）
+41. Sue Rexford
 
-**来源：**（2024 年 204 阅读 B 第 41—45 题人物观点和主题改编；人名为虚构，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
+## 练习 7｜2024 年第 42 题
 
-Match each person with the best description. Two descriptions are extra. Use each description at most once.
+**来源**：2024 年 204 第 42 题，阅读 B，2 分。`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页。
 
-A. The activity should fit the intended subject of study.
+42. Sara Harberson
 
-B. A project can show initiative without being part of a school club.
+## 练习 8｜2024 年第 43 题
 
-C. Students should avoid activities that require long-term effort.
+**来源**：2024 年 204 第 43 题，阅读 B，2 分。`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页。
 
-D. What matters is a commitment that makes an unusual choice meaningful.
+43. Katie Kelley
 
-E. Positive changes in the wider community deserve recognition.
+## 练习 9｜2024 年第 44 题
 
-F. Strong achievement in a focused activity can make an applicant stand out.
+**来源**：2024 年 204 第 44 题，阅读 B，2 分。`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页。
 
-G. High marks alone are always enough to impress a selective college.
+44. Mayghin Levine
 
-### 第 11 题｜匹配
+## 练习 10｜2024 年第 45 题
 
-**来源：**（2024 年 204 阅读 B 人物观点改编，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
+**来源**：2024 年 204 第 45 题，阅读 B，2 分。`C:\books\英语2\2024年考研英语二.pdf`，PDF 第 11—12 页。
 
-Ava tells applicants that they can start a small project of their own. Her example is a pupil who designed and ran a simple repair service without being asked to do so by a teacher.
-
-### 第 12 题｜匹配
-
-**来源：**（2024 年 204 阅读 B 人物观点改编，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
-
-Ben says a rare hobby is not valuable just because it is rare. If a student has invested time and care in it, however, it may show something distinctive about the applicant.
-
-### 第 13 题｜匹配
-
-**来源：**（2024 年 204 阅读 B 人物观点改编，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
-
-Cara observes that applicants with excellent grades are common at selective institutions. A student can distinguish herself by demonstrating real skill in one carefully chosen pursuit.
-
-### 第 14 题｜匹配
-
-**来源：**（2024 年 204 阅读 B 人物观点改编，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
-
-David encourages someone who hopes to study engineering to describe a building project. He argues that an activity can help show why the applicant has chosen a particular field.
-
-### 第 15 题｜匹配
-
-**来源：**（2024 年 204 阅读 B 人物观点改编，[中国教育在线公开试题](https://kaoyan.eol.cn/shiti/yingyu/202312/t20231226_2551126.shtml)）。
-
-Eva is particularly interested in what changed for other people. A learner who organised a successful programme for local children may have achieved something that an admissions officer wants to know about.
-
-## 第四组：人物观点对应（第 16—20 题）
-
-**来源：**（本资料自拟）。
-
-Match each speaker with the best statement. Two statements are extra. Use each statement at most once.
-
-A. Give new users a chance to learn in person.
-
-B. Judge the programme by whether it reaches underserved people.
-
-C. Keep a non-digital option for essential bookings.
-
-D. Publish rules at the end of each year only.
-
-E. Collect only the information the service really needs.
-
-F. Try a small change before making it permanent.
-
-G. Design the app around the needs of its most frequent users alone.
-
-### 第 16 题｜匹配
-
-**来源：**（本资料自拟）。
-
-Nora says a booking form needs a name and a way to send a confirmation. She sees no reason to ask for details unrelated to making the appointment.
-
-### 第 17 题｜匹配
-
-**来源：**（本资料自拟）。
-
-Omar offers to sit with people during their first visit and show them how to make a booking. A printed handout can come later, once they know where the key buttons are.
-
-### 第 18 题｜匹配
-
-**来源：**（本资料自拟）。
-
-Priya agrees that online booking can be convenient. She nevertheless insists that a resident without internet access should still be able to call for an urgent slot.
-
-### 第 19 题｜匹配
-
-**来源：**（本资料自拟）。
-
-Ravi wants the team to compare use among occasional visitors and people in neighbourhoods that have rarely used the service. High numbers from the regulars may hide gaps elsewhere.
-
-### 第 20 题｜匹配
-
-**来源：**（本资料自拟）。
-
-Tessa suggests letting one office use the new reminder format for a fortnight, checking missed appointments and only then deciding whether every office should adopt it.
-
-## 第五组：森林恢复中的不同观点（第 21—25 题）
-
-**来源：**（2026 年 204 阅读 B 第 41—45 题观点改编；短段为自拟转述，[新东方公开估分卷·阅读 B 前页](https://kaoyan.xdf.cn/202512/15055199_8.html)）。
-
-Match each speaker with the best statement. Two are extra. Use each statement at most once.
-
-A. Local priorities may not be the same as the funders' aim.
-
-B. Meeting the seed needs of restoration projects is difficult.
-
-C. Restoration is successful only when the largest trees are planted.
-
-D. The timing of seed production can affect when seeds must be gathered.
-
-E. A project should consider the people who carry it out as well as the trees.
-
-F. Insects that reproduce more quickly can become serious pests.
-
-G. A common meaning for the word forest makes restoration easy.
-
-### 第 21 题｜匹配
-
-**来源：**（2026 年 204 阅读 B 第 41 题观点改编，[新东方公开估分卷·阅读 B 前页](https://kaoyan.xdf.cn/202512/15055199_8.html)）。
-
-A researcher says plans often specify thousands of seedlings before anyone checks whether nurseries can supply enough seeds of the right kinds. Finding that supply is a practical challenge in its own right.
-
-### 第 22 题｜匹配
-
-**来源：**（2026 年 204 阅读 B 第 42 题观点改编，[新东方公开估分卷·阅读 B 前页](https://kaoyan.xdf.cn/202512/15055199_8.html)）。
-
-Kettle notes that certain important trees do not produce seeds annually. If collectors miss a rare season when many seeds are available, they may wait years for the next opportunity.
-
-### 第 23 题｜匹配
-
-**来源：**（2026 年 204 阅读 B 第 43 题观点改编，[新东方公开估分卷·阅读 B 续页](https://kaoyan.xdf.cn/202512/15055199_9.html)）。
-
-Stanturf points out that a warming climate may let some insects go through more generations in one year. An insect that once caused little damage may then become much harder to control.
-
-### 第 24 题｜匹配
-
-**来源：**（2026 年 204 阅读 B 第 44 题观点改编，[新东方公开估分卷·阅读 B 续页](https://kaoyan.xdf.cn/202512/15055199_9.html)）。
-
-Brancalion contrasts donors who want to store carbon with farmers who need a reliable water supply. Planners need to make sure one objective does not silence the other.
-
-### 第 25 题｜匹配
-
-**来源：**（2026 年 204 阅读 B 第 45 题观点改编，[新东方公开估分卷·阅读 B 续页](https://kaoyan.xdf.cn/202512/15055199_9.html)）。
-
-Chazdon argues that a report on the species planted is not enough. The people who look after the land are the ones who turn a project into continuing forest restoration.
-
-[做完后核对 AN04 答案与解析](AN04-阅读理解B-例题答案.md)
+45. Erica Gwyn
